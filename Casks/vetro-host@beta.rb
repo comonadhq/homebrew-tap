@@ -1,6 +1,6 @@
 cask "vetro-host@beta" do
-  version "1.0.0-rc.5"
-  sha256 "66c18cee9fa1d8df1daf1c188e8a884fc9326cd5428b07bf043d7099b1387e9a"
+  version "1.0.0-rc.6"
+  sha256 "6b9fc7746f5d07c7a227ba30c377dd228c2c9311032f628e7f27e44fe9ac3e33"
 
   url "https://github.com/comonadhq/vetro/releases/download/v#{version}/VetroHost-#{version}.dmg",
       verified: "github.com/comonadhq/vetro/"
@@ -10,11 +10,13 @@ cask "vetro-host@beta" do
 
   auto_updates true
   conflicts_with cask: "vetro-host"
-  depends_on macos: ">= :tahoe"
+  depends_on macos: ">= :golden_gate"
 
   app "VetroHost.app"
 
   zap trash: [
+    "~/Library/Application Support/uk.co.comonad.vetro.host",
+    "~/Library/Application Support/Vetro",
     "~/Library/Application Support/VetroHost",
     "~/Library/Caches/uk.co.comonad.vetro.host",
     "~/Library/Preferences/uk.co.comonad.vetro.host.plist",

@@ -1,6 +1,6 @@
 cask "vetro-host@beta" do
-  version "1.0.0-rc.13"
-  sha256 "6d5922e237eea03ea6c16d88c8b615df38bee74f1fbcfcef484e8a1dcaa529e8"
+  version "1.0.0-rc.14"
+  sha256 "cc8e35f2e1b69c4ad6bec95a3ad1bd636708f594808f278666fbf60bc4931e46"
 
   url "https://github.com/comonadhq/vetro/releases/download/v#{version}/VetroHost-#{version}.dmg",
       verified: "github.com/comonadhq/vetro/"
